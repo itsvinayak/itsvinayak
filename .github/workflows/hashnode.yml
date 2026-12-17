@@ -1,9 +1,15 @@
 name: Latest blog post workflow
 on:
   schedule:
-    # Runs every hour
-    - cron: '0 * * * *'
+    - cron: '7 * * * *'
   workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-content-update
+  cancel-in-progress: false
 
 jobs:
   update-readme-with-blog:
@@ -15,3 +21,8 @@ jobs:
         with:
           max_post_count: "6"
           feed_list: "https://itsvinayak.hashnode.dev/rss.xml"
+      - uses: gautamkrishnar/blog-post-workflow@master
+        with:
+          comment_tag_name: "DEVTO"
+          max_post_count: "5"
+          feed_list: "https://dev.to/feed/itsvinayak"

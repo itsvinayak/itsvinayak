@@ -32,6 +32,6 @@ I'm a Senior Software Engineer based in Bengaluru, India. I work on payment prod
 
 <div align="center">
 
-*Build thoughtfully. Keep learning.*
+![Quote](https://github-readme-quotes-bay.vercel.app/quote?theme=default&animation=grow_out_in&layout=minimal&font=Architect&quoteType=random&fontColor=black)
 
 </div>
